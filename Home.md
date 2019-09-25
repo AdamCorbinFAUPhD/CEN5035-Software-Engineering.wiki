@@ -2,7 +2,7 @@ This is a collection of ideas that I would like to talk about
 * Process - How its important for large teams to have the same rhythm. Really important on safety critical projects.
 * Planning - Coming up with a plan helps guide team(s) towards end goals.
 * Demos - Showcase work and accomplishments to the larger project. Good for keeping schedule. Forcing teams to integrate 
-* Design
+* Design - Model based design 
 * Tips
   * Try to think end-to-end which includes test. In aviation test can be the most expensive
   * When designing or making change make sure its scalable if you are working on a large project
