@@ -6,6 +6,7 @@ This is a collection of ideas that I would like to talk about
 * Tips
   * Try to think end-to-end which includes test. In aviation test can be the most expensive
   * When designing or making change make sure its scalable if you are working on a large project
+  * Change impact analysis - Many different layers, when you change something that might affect downstream artifacts(IMO) you should be responsible for notifying the impacts 
 * Task Management
   - Trello, Jira, Rally, YouTrack, GitHub/GitLab issues
 * Configuration management
