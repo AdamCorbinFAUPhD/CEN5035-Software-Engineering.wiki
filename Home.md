@@ -1,6 +1,8 @@
 # Process and Planning
 * Process - How its important for large teams to have the same rhythm. Really important on safety critical projects.
+  - Work instructions om a wiki form
 * Planning - Coming up with a plan helps guide team(s) towards end goals.
+  - Master schedule to show how everything goes together with dates
 * Demos - Showcase work and accomplishments to the larger project. Good for keeping schedule. Forcing teams to integrate 
 
 # Team Collaboration and Management
